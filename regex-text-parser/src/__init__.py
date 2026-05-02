@@ -1,0 +1,1 @@
+"""RegEx text parser package."""
