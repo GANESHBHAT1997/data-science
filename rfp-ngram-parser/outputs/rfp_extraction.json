@@ -1,0 +1,56 @@
+{
+  "rfp_title": {
+    "value": "Enterprise Resource Planning (ERP) System and Implementation Services",
+    "confidence": 0.95,
+    "page_number": 1,
+    "evidence": "Enterprise Resource Planning (ERP) System and"
+  },
+  "issuing_agency": {
+    "value": "City Of New Braunfels",
+    "confidence": 0.9,
+    "page_number": 1,
+    "evidence": "CITY OF NEW BRAUNFELS"
+  },
+  "solicitation_number": {
+    "value": "RFP 23-006",
+    "confidence": 0.95,
+    "page_number": 1,
+    "evidence": "Solicitation # RFP 23-006"
+  },
+  "issue_date": {
+    "value": "December 15, 2022",
+    "confidence": 0.95,
+    "page_number": 1,
+    "evidence": "Date Issued: December 15, 2022"
+  },
+  "due_date": {
+    "value": "FEBRUARY 2, 2023 3:00 P.M. CST",
+    "confidence": 1.0,
+    "page_number": 1,
+    "evidence": "Solicitation # RFP 23-006 Date Issued: December 15, 2022 RESPONSES MUST BE RECEIVED NO LATER THAN: 3:00 P.M. CST FEBRUARY 2, 2023 New Braunfels Purchasing Department: Phone: 830-221-4089"
+  },
+  "contact_phone": {
+    "value": "830-221-4089",
+    "confidence": 0.95,
+    "page_number": 1,
+    "evidence": "New Braunfels Purchasing Department: Phone: 830-221-4089"
+  },
+  "contact_email": {
+    "value": "bcoleman@newbraunfels.gov",
+    "confidence": 0.95,
+    "page_number": 1,
+    "evidence": "Email: bcoleman@newbraunfels.gov"
+  },
+  "question_deadline": {
+    "value": "January 15, 2023",
+    "confidence": 0.9,
+    "page_number": 6,
+    "evidence": "All questions concerning this solicitation shall be in writing, on or before January 15, 2023 ,"
+  },
+  "pre_proposal_conference": {
+    "value": "January 10, 2023 10:00 AM",
+    "confidence": 0.667,
+    "page_number": 4,
+    "evidence": "A Pre-Proposal Conference will be hosted virtually. Remote access via Zoom instructions are: When: January 10, 2023 10:00 AM Central Time (US and Canada) Topic: Pre-Proposal Conference Register in advance for this webinar: https://us02web.zoom.us/webinar/register/WN_ajR3tEYrQeK37i8YiUYRgw"
+  }
+}

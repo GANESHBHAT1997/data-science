@@ -1,0 +1,5 @@
+outputs/*.db
+outputs/*.sqlite
+outputs/*.sqlite3
+__pycache__/
+.pytest_cache/
